@@ -18,21 +18,11 @@ Or in **Command Prompt**:
 powershell -c "irm https://github.com/akuraiz2/deskdot/raw/main/install.ps1 | iex"
 ```
 
-It downloads Deskdot, puts it in `%LOCALAPPDATA%\Programs\Deskdot` and opens it. You can [read the script](install.ps1) first.
+It downloads Deskdot, puts it in `%LOCALAPPDATA%\Programs\Deskdot` and opens it. To update, run the same line again. You can [read the script](install.ps1) first.
 
-**No commands?** [Download Deskdot](https://github.com/akuraiz2/deskdot/raw/main/Deskdot.zip), open the zip, move `Deskdot.exe` anywhere you like, then open it. Windows may show a warning, because the app is new and not signed.
+**No commands?** [Download Deskdot 3.0](https://github.com/akuraiz2/deskdot/raw/main/Deskdot.zip), open the zip, move `Deskdot.exe` anywhere you like, then open it. Windows may show a warning, because the app is new and not signed.
 
 Needs Windows 10 (version 1809 or newer) or Windows 11, and an iPhone or Android phone on the same Wi-Fi.
-
-## Update it
-
-When a new version is ready, a white **Update** button appears in the Deskdot window. Press it once. Deskdot closes, opens again, and your phones stay added. If something goes wrong, the old version comes back.
-
-You have version 3.0? It has no Update button yet. Run the install line one more time.
-
-## Windows blocked it?
-
-If you see "An Application Control policy has blocked this file", that is most likely **Smart App Control**, a part of Windows 11 that blocks new apps that are not signed. Deskdot is not signed yet, so it can't open on that PC while Smart App Control is on. Please don't lower your protection only for this app unless you understand what that means.
 
 ## Add your phone
 
@@ -62,7 +52,6 @@ If you see "An Application Control policy has blocked this file", that is most l
 - Your phone installs a small certificate so it can trust your PC. It can only vouch for that one PC. The key that could make more is destroyed as soon as it is made.
 - Add phones only on your own home Wi-Fi, never on public Wi-Fi.
 - It cannot control apps that run as administrator.
-- It checks this page for a new version once a day. You can turn that off in Settings.
 
 [Privacy](PRIVACY.md)
 
