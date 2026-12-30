@@ -7,7 +7,7 @@ $zip = Join-Path $env:TEMP 'Deskdot.zip'
 $from = 'https://github.com/akuraiz2/deskdot/raw/main/'
 
 Write-Host 'Downloading Deskdot...'
-$version, $sum = (Invoke-RestMethod ($from + 'version.txt') -UseBasicParsing).Trim() -split '\s+'
+$version, $sum, $null = (Invoke-RestMethod ($from + 'version.txt') -UseBasicParsing).Trim() -split '\s+'
 Invoke-WebRequest ($from + 'Deskdot.zip') -OutFile $zip -UseBasicParsing
 if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne $sum) { Remove-Item $zip; throw 'The download is damaged. Nothing was installed. Please try again.' }
 
